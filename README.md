@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing the nutritional and caffeine profile of **242 Starbucks beverages** across menu categories, designed with a clean, brand-aligned Starbucks aesthetic.
 
-![Dashboard Preview](assets/dashboard-preview.png)
+![Dashboard Preview](C:\Users\HP\OneDrive\Pictures\Screenshots\Screenshot 2027-01-01 111345.png)
 > *Tip: Export or screenshot your finished Power BI report and save it as `assets/dashboard-preview.png` so it renders right here on GitHub!*
 
 ---
