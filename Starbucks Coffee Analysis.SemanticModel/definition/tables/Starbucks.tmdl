@@ -1,0 +1,216 @@
+table Starbucks
+	lineageTag: ae19e81b-2118-4607-9866-a490fec1b61a
+
+	measure 'Average Sugar' = AVERAGE(Starbucks[Sugar_g])
+		lineageTag: dded3401-8648-4787-9b6d-5fdfc09c7070
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Average Caffine' = AVERAGE(Starbucks[Caffeine_mg])
+		lineageTag: 7b8d0d65-7eec-43ef-a047-e3e8caf30f1e
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure 'Total Beverages' = DISTINCTCOUNT(Starbucks[Beverage])
+		formatString: 0
+		lineageTag: 1d3c2745-7069-407a-bf83-c3b535abf5d9
+
+	measure 'Total Records' = COUNTROWS(Starbucks)
+		formatString: 0
+		lineageTag: c4c00e33-33a3-4670-b009-78df949fe669
+
+	measure 'Total Categories' = DISTINCTCOUNT(Starbucks[Category])
+		formatString: 0
+		lineageTag: 3cbbf55b-d2e8-4494-b234-a3d77cc07ade
+
+	measure 'Average Calories' = AVERAGE(Starbucks[Calories])
+		lineageTag: 16739729-8585-45d2-b229-22bf322179f5
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Category
+		dataType: string
+		lineageTag: a6e23083-a495-478a-9550-1c05751ae5ae
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Beverage
+		dataType: string
+		lineageTag: 00085a01-bc99-4790-9e29-20449efe2aa2
+		summarizeBy: none
+		sourceColumn: Beverage
+
+		annotation SummarizationSetBy = Automatic
+
+	column Preparation
+		dataType: string
+		lineageTag: a1aff8e8-da93-4930-a2b9-89664e79a441
+		summarizeBy: none
+		sourceColumn: Preparation
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calories
+		dataType: int64
+		formatString: 0
+		lineageTag: fcaa523a-6ba3-4664-8c9f-fb46977b38e3
+		summarizeBy: sum
+		sourceColumn: Calories
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Total Fat (g)'
+		dataType: double
+		lineageTag: 2e31b4ce-a904-4973-aabe-ad154253a3d3
+		summarizeBy: sum
+		sourceColumn: " Total Fat (g)"
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Trans Fat (g) '
+		dataType: double
+		lineageTag: 6310d02c-3d21-4ef1-9b30-0994a81e4aa2
+		summarizeBy: sum
+		sourceColumn: "Trans Fat (g) "
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Saturated Fat (g)'
+		dataType: double
+		lineageTag: e9c8cf74-6189-499f-afda-a2a7e5c9dbf2
+		summarizeBy: sum
+		sourceColumn: Saturated Fat (g)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ' Sodium (mg)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2ffca4f5-7de2-43f9-ab10-26e81c61409e
+		summarizeBy: sum
+		sourceColumn: " Sodium (mg)"
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Total Carbohydrates (g) '
+		dataType: int64
+		formatString: 0
+		lineageTag: 492a9dd9-fb82-4cec-b854-fe9800282f49
+		summarizeBy: sum
+		sourceColumn: " Total Carbohydrates (g) "
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Cholesterol (mg)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 52cace19-82b3-43b2-b85e-80a017f39849
+		summarizeBy: sum
+		sourceColumn: Cholesterol (mg)
+
+		annotation SummarizationSetBy = Automatic
+
+	column ' Dietary Fibre (g)'
+		dataType: int64
+		formatString: 0
+		lineageTag: f7331ebf-1e80-49fd-b5c8-20330ecc9556
+		summarizeBy: sum
+		sourceColumn: " Dietary Fibre (g)"
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sugar_g
+		dataType: double
+		lineageTag: 6446d4fe-d1b4-447f-ac91-4e69163db7ce
+		summarizeBy: sum
+		sourceColumn: Sugar_g
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ' Protein (g) '
+		dataType: double
+		lineageTag: 1a8a9618-e3b5-494e-ab8f-0fbaeedc99a4
+		summarizeBy: sum
+		sourceColumn: " Protein (g) "
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Vitamin A (% DV) '
+		dataType: double
+		lineageTag: 9c2d7263-4784-4285-b893-cfb780a4acf2
+		summarizeBy: sum
+		sourceColumn: "Vitamin A (% DV) "
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Vitamin C (% DV)'
+		dataType: double
+		lineageTag: 4675f7ad-0703-4ad5-aa3d-7e2ce7c693ed
+		summarizeBy: sum
+		sourceColumn: Vitamin C (% DV)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ' Calcium (% DV) '
+		dataType: double
+		lineageTag: 0afc3f4e-dff0-47bd-aec7-628fafaacb03
+		summarizeBy: sum
+		sourceColumn: " Calcium (% DV) "
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Iron (% DV) '
+		dataType: double
+		lineageTag: f7f23c41-df32-48bb-8895-f7fdc0dd998b
+		summarizeBy: sum
+		sourceColumn: "Iron (% DV) "
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Caffeine_mg
+		dataType: double
+		lineageTag: 9bf0466a-8149-48e1-8076-10f0432d6e8b
+		summarizeBy: sum
+		sourceColumn: Caffeine_mg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition Starbucks = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\HP\.gemini\antigravity\scratch\Starbucks-Coffee-Analysis\starbucks.csv"),[Delimiter=",", Columns=18, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Beverage_category", type text}, {"Beverage", type text}, {"Beverage_prep", type text}, {"Calories", Int64.Type}, {" Total Fat (g)", type number}, {"Trans Fat (g) ", type number}, {"Saturated Fat (g)", type number}, {" Sodium (mg)", Int64.Type}, {" Total Carbohydrates (g) ", Int64.Type}, {"Cholesterol (mg)", Int64.Type}, {" Dietary Fibre (g)", Int64.Type}, {" Sugars (g)", Int64.Type}, {" Protein (g) ", type number}, {"Vitamin A (% DV) ", Percentage.Type}, {"Vitamin C (% DV)", Percentage.Type}, {" Calcium (% DV) ", Percentage.Type}, {"Iron (% DV) ", Percentage.Type}, {"Caffeine (mg)", type text}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type",{{"Beverage_category", "Category"}, {"Beverage_prep", "Preparation"}, {" Sugars (g)", "Sugar_g"}, {"Caffeine (mg)", "Caffeine_mg"}}),
+				    #"Trimmed Text" = Table.TransformColumns(#"Renamed Columns",{{"Category", Text.Trim, type text}, {"Beverage", Text.Trim, type text}, {"Preparation", Text.Trim, type text}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Trimmed Text",{{"Category", type text}, {"Beverage", type text}, {"Preparation", type text}, {"Calories", Int64.Type}, {"Sugar_g", type number}, {"Caffeine_mg", type number}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

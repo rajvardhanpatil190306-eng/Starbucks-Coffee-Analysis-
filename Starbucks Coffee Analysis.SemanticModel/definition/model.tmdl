@@ -1,0 +1,24 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+/// Errors in queries that were loaded on 1/1/2027 9:57:55 AM.
+queryGroup 'Query Errors - 1/1/2027 9:57:55 AM'
+
+	annotation PBI_QueryGroupOrder = 0
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Starbucks","Errors in Starbucks"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Starbucks
+
+ref cultureInfo en-IN
+

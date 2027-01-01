@@ -1,0 +1,41 @@
+{
+  "name": "Starbucks Coffee Analysis Theme",
+  "dataColors": [
+    "#006241",
+    "#5C4033",
+    "#C49A6C",
+    "#9CAF88",
+    "#D4C9B8",
+    "#1E3932",
+    "#8C6D46",
+    "#4B7F6E"
+  ],
+  "background": "#F7F5EE",
+  "foreground": "#1E3932",
+  "tableAccent": "#006241",
+  "maximum": "#006241",
+  "minimum": "#D4E9E2",
+  "center": "#C49A6C",
+  "textClasses": {
+    "callout": {
+      "fontSize": 28,
+      "fontFace": "Segoe UI Bold",
+      "color": "#006241"
+    },
+    "title": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E3932"
+    },
+    "header": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1E3932"
+    },
+    "label": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI",
+      "color": "#4B5954"
+    }
+  }
+}
